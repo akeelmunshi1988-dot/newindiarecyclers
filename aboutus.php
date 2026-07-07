@@ -1,0 +1,15 @@
+<?php include('header.php'); ?>
+    <section id="sec-about" class="sec-about pt-5 pb-5">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-md-10 col-lg-8">
+          <h1 class="h4">About us</h1>
+          <p class="mt-4 mb-4">Co-working spaces are brilliant for smaller companies of up to 4 people who want a regular workspace. Cost effective, flexible and full of a vibrant energy that comes from hundreds of like-minded people going it alone.</p>
+        </div>
+      </div>
+      </div>
+    </section>
+
+<?php include('footer.php'); ?>
+</body>
+</html>
